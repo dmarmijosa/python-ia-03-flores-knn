@@ -1,5 +1,8 @@
 # Flores sintéticas con k-NN
 
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3670A0?logo=python&logoColor=ffdd54)](https://www.python.org/)
+[![Pruebas con unittest](https://img.shields.io/badge/Pruebas-unittest-5B6472)](https://docs.python.org/3/library/unittest.html)
+
 Proyecto 03 del portafolio Python e IA. Clasifica tres tipos ficticios de flores a partir de medidas simuladas y compara el modelo con una predicción de clase mayoritaria. No descarga datos ni utiliza bibliotecas externas.
 
 ## Ejecutar
